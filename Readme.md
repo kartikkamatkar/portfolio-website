@@ -51,7 +51,7 @@ A mini dashboard featuring animated counters (including follower count animation
 A lightweight reaction-based mini game added for engagement, without affecting performance.
 
 ✅ Image Gallery Section
-A separate gallery section where images can be added easily, featuring hover zoom and subtle motion effects.
+A separate gallery section where images can be added easily, featuring hover zoom and subtle motion effects..
 
 ✅ Fully Responsive Design
 Mobile-first layout that adapts smoothly across phones, tablets, and desktops.
