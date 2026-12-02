@@ -9,7 +9,7 @@ Open index.html in any modern web browser
 
 The portfolio will load automatically with all animations and interactions enabled
 
-No setup, build tools, or frameworks are required.
+No setup, build tools, or frameworks are required..
 
 Key Features Implemented
 
